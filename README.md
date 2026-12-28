@@ -1,46 +1,24 @@
 # Jose Sanchez Gonzalez
 
-I build robot perception, control, and AI software—from humanoid simulation and physical arm teleoperation to retrieval tools that show their sources.
+I build robot perception, control, and simulation. M.S. in Artificial Intelligence, Oregon State University.
 
-Seeking **robotics software, embodied AI, computer vision, and AI/software engineering** roles. M.S. Artificial Intelligence and B.S. Computer Science, Oregon State University.
+[Portfolio](https://jose-sanchez-portfolio-com.vercel.app/) · [Résumé](https://jose-sanchez-portfolio-com.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/jose-j-sanchez-gonzalez/)
 
-[Portfolio](https://jose-sanchez-portfolio-com.vercel.app/) · [Résumé](https://jose-sanchez-portfolio-com.vercel.app/resume.pdf) · [LinkedIn](https://linkedin.com/in/jose-j-sanchez-gonzalez-84a800257/) · [Email](mailto:josejsanchez20172@gmail.com)
+### Robotics
 
-## Humanoid Simulation
+| Project | Description | Tools |
+| --- | --- | --- |
+| [Humanoid Locomotion](https://github.com/joses2017smjh/bhl-robustness-ladder) | Walking policies trained in Isaac Lab and tested in MuJoCo. Randomized training cut simulated falls from 77/360 to 0/360. | PPO, Isaac Lab, MuJoCo |
+| [Humanoid Navigation](https://github.com/joses2017smjh/bhl-robustness-ladder/blob/main/docs/RANDOM_MAZE.md) | Lidar mapping and A\* planning over a learned gait. 12/12 new mazes in simulation, using the simulator's pose. | MuJoCo, LiDAR, A\* |
+| [Language-Guided Manipulation](https://github.com/joses2017smjh/bhl-robustness-ladder/blob/main/docs/WAITER_PROGRAM.md) | A humanoid picks, carries, and delivers from a written instruction. 76/100 in simulation, with standing assistance. | SmolVLA, imitation learning |
+| [Humanoid VR Teleoperation](https://github.com/joses2017smjh/quest-vr-teleop) | Quest controllers drive the arms of the Berkeley Humanoid Lite I built. | WebXR, inverse kinematics, SocketCAN |
+| [Vision-Guided Pruning](https://github.com/joses2017smjh/isaac-sim-pruning-workflow) | A simulated UR5e tracks a branch and releases it only after its checks pass. | Isaac Sim, OpenCV, RGB-D |
+| [Garment Folding](https://github.com/joses2017smjh/IsaacSimFolding) | A vision-language-action policy for two arms, with paired policy tests. | Isaac Sim, SmolVLA |
 
-[![A simulated humanoid explores a maze with lidar mapping and sensor displays](https://raw.githubusercontent.com/joses2017smjh/bhl-robustness-ladder/main/docs/gifs/random-maze-humanoid-sensors.gif)](https://jose-sanchez-portfolio-com.vercel.app/projects/humanoid-navigation/)
+### Perception and AI software
 
-*Learned gait with scripted planning and oracle pose/goal, at 5× playback. A selected simulation rollout; sensor display panels are separate from the control inputs.*
-
-Three areas in [**Humanoid Robustness Ladder**](https://github.com/joses2017smjh/bhl-robustness-ladder):
-
-- **[Locomotion & Control](https://jose-sanchez-portfolio-com.vercel.app/projects/bhl-robustness-ladder/)** — Isaac Lab training, MuJoCo qualification, disturbances, and terrain rollouts. Recent turning and terrain studies retain their exact controller and evaluation scope.
-- **[Perception & Navigation](https://github.com/joses2017smjh/bhl-robustness-ladder/blob/main/docs/RANDOM_MAZE.md)** — Online lidar mapping, maze planning, sensor-fault studies, and matched navigation controls.
-- **[Language-Guided Manipulation](https://github.com/joses2017smjh/bhl-robustness-ladder/blob/main/docs/WAITER_PROGRAM.md)** — SmolVLA selects a tumbler, loads a tray, and carries it to the instructed table. **76/100** held-out-phrasing successes in simulation, with standing assistance and a small instruction domain.
-
-## RAG & Agents
-
-[![Illustrated MetaNaviT query and source-inspection workflow](https://raw.githubusercontent.com/joses2017smjh/MetaNavT/main/doc/gifs/ask.gif)](https://github.com/joses2017smjh/MetaNavT)
-
-*Illustrated retrieval workflow on demo files. Quantitative retrieval evaluations are documented separately.*
-
-- **[MetaNaviT](https://github.com/joses2017smjh/MetaNavT)** — Hybrid retrieval over research files, source tracing, reviewable file operations, MCP tools, and ranking evaluations. Independent extensions build on an original six-person team project.
-- **[Agentic Soccer MCP](https://github.com/joses2017smjh/Agentic-Soccer-Match-Prediction-MCP)** — FastAPI, LangGraph, and MCP tools for soccer analysis. Historical forecasting and agent tests are separate from the synthetic demo interface.
-
-## Computer Vision & VLA
-
-- **[Bimanual Garment Folding](https://github.com/joses2017smjh/IsaacSimFolding)** — Camera-driven policies, cloth simulation, and paired evaluation gates. Later runtime-horizon comparisons remain inconclusive; the baseline is retained.
-- **[Vision-Guided Pruning](https://github.com/joses2017smjh/isaac-sim-pruning-workflow)** — RGB-D branch tracking, sensor-gated release, and independent checks of recorded successes and failures in Isaac Sim.
-- **[SPUR Metric Depth](https://github.com/joses2017smjh/spur-depth-service)** — PyTorch depth models, RGB-D branch perception, a FastAPI service, and ONNX export. Synthetic depth results are measured; real-orchard accuracy remains unverified.
-
-## Physical robotics
-
-**[Quest VR Teleoperation](https://github.com/joses2017smjh/quest-vr-teleop)** connects WebXR controller poses to inverse kinematics and SocketCAN arm control. Calibration checks cover ten arm joints. [Watch the hardware preview](https://jose-sanchez-portfolio-com.vercel.app/projects/berkeley-humanoid-vr/).
-
-## Technical focus
-
-**Robotics & vision:** Python, C++, PyTorch, OpenCV, Isaac Sim / Isaac Lab, MuJoCo, ROS 2, SocketCAN, ONNX Runtime.
-
-**AI & software:** FastAPI, PostgreSQL / pgvector, hybrid retrieval, RAG, MCP, Docker, and Slurm.
-
-The [portfolio](https://jose-sanchez-portfolio-com.vercel.app/#projects) presents short visual case studies. The repositories contain setup, architecture, dated results, and current limits.
+| Project | Description | Tools |
+| --- | --- | --- |
+| [SPUR Metric Depth](https://github.com/joses2017smjh/spur-depth-service) | Multi-view depth for thin branches. 4.45 ± 0.57 cm trunk error on synthetic orchards. | PyTorch, DINOv2, ONNX Runtime |
+| [MetaNaviT](https://github.com/joses2017smjh/MetaNavT) | Hybrid search with cited answers, live on AWS. I extended a six-person capstone on my own. | FastAPI, pgvector, AWS |
+| [Agentic Soccer MCP](https://github.com/joses2017smjh/Agentic-Soccer-Match-Prediction-MCP) | Match forecasts from an agent that shows its tool calls, with a 1,520-match backtest. | LangGraph, MCP, XGBoost |
